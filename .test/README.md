@@ -1,4 +1,3 @@
-**Simulations Provided:** 
 This folder includes all SCALE-SIM experiments performed.
 
 **Individual Tests:**

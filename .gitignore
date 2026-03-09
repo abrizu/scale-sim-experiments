@@ -32,5 +32,4 @@ large_accelerator/
 jetson_nano/
 jetson_xavier/
 *TRACE.csv
-logs/
 

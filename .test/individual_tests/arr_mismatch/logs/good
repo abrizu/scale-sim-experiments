@@ -1,0 +1,55 @@
+====================================================
+******************* SCALE SIM **********************
+====================================================
+Array Size: 	32x32
+SRAM IFMAP (kB): 	64
+SRAM Filter (kB): 	64
+SRAM OFMAP (kB): 	64
+Dataflow: 	Weight Stationary
+topology file path: 	./.test/arr_mismatch/topology/good_net.csv
+layout file path: 	./layouts/conv_nets/test.csv
+Working in ESTIMATE BANDWIDTH mode.
+====================================================
+
+Running Layer 0
+Total cycles: 601788
+Compute cycles: 597505
+Stall cycles: 0
+Overall utilization: 99.23%
+Mapping efficiency: 100.00%
+Average IFMAP SRAM BW: 31.753 words/cycle
+Average Filter SRAM BW: 0.084 words/cycle
+Average OFMAP SRAM BW: 31.753 words/cycle
+Average IFMAP DRAM BW: 31.553 words/cycle
+Average Filter DRAM BW: 0.132 words/cycle
+Average OFMAP DRAM BW: 31.758 words/cycle
+Saving traces: Done!
+
+Running Layer 1
+Total cycles: 113640
+Compute cycles: 109745
+Stall cycles: 0
+Overall utilization: 99.23%
+Mapping efficiency: 100.00%
+Average IFMAP SRAM BW: 31.754 words/cycle
+Average Filter SRAM BW: 0.084 words/cycle
+Average OFMAP SRAM BW: 31.754 words/cycle
+Average IFMAP DRAM BW: 30.968 words/cycle
+Average Filter DRAM BW: 9.375 words/cycle
+Average OFMAP DRAM BW: 31.884 words/cycle
+Saving traces: Done!
+
+Running Layer 2
+Total cycles: 113640
+Compute cycles: 109745
+Stall cycles: 0
+Overall utilization: 99.23%
+Mapping efficiency: 100.00%
+Average IFMAP SRAM BW: 31.754 words/cycle
+Average Filter SRAM BW: 0.084 words/cycle
+Average OFMAP SRAM BW: 31.754 words/cycle
+Average IFMAP DRAM BW: 30.968 words/cycle
+Average Filter DRAM BW: 9.375 words/cycle
+Average OFMAP DRAM BW: 31.884 words/cycle
+Saving traces: Done!
+************ SCALE SIM Run Complete ****************
