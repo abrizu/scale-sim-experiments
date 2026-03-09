@@ -27,3 +27,10 @@ test*
 configs_test
 benchmark_results
 results/
+
+large_accelerator/
+jetson_nano/
+jetson_xavier/
+*TRACE.csv
+logs/
+

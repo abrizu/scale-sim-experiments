@@ -1,1 +1,0 @@
-py ./scalesim/scale.py -c configs/scale.cfg -t topologies/conv_nets/test.csv -p ./ >> .test/log_test
