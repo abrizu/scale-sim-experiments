@@ -15,7 +15,7 @@ Each simulation computes on the same CNN structure to clearly highlight computat
 
 Disclaimer however, they are not 100% accurate. Additionally, compile time for each accelerator is very long.
 
-* To run: powershell\scale-sim> py ./.tests/runner.py
+* To run: powershell\scale-sim> py ./.test/runner.py
 * From here, you can choose 1,2,3 to select which simulation to perform.
  
 By: Aaron Brizuela

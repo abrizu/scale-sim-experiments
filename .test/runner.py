@@ -11,8 +11,9 @@ class Driver():
     def __init__(self):
         self.experiments = {
             "1": ("Jetson Nano", Path("./.test/scripts/nano.bat")),
-            "2": ("Jetson Xavier", Path("./.test/scripts/xavier.bat")),
+            "2": ("Jetson Orin AGX", Path("./.test/scripts/orin.bat")),
             "3": ("Large Accelerator", Path("./.test/scripts/large_accelerator.bat")),
+            "4": ("Best Fit Accelerator", Path("./.test/scripts/best_fit.bat")),
         }
 
     def show_menu(self):

@@ -30,6 +30,7 @@ results/
 
 large_accelerator/
 jetson_nano/
-jetson_xavier/
+jetson_orin_agx/
+best_efficiency_topology_run/
 *TRACE.csv
 
