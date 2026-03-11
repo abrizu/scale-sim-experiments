@@ -32,6 +32,8 @@ large_accelerator/
 jetson_nano/
 jetson_orin_agx/
 best_efficiency_topology_run/
+very_large_accelerator/
 high_util_16x16/
 *TRACE.csv
+
 
